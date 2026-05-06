@@ -1,0 +1,3 @@
+latency,duration,type,marker_value,key,timestamp,marker_id
+4.688003,15.047914,Eyes_Opened,1,-1,1591321386.663595,1
+24.749523,15.048264,Eyes_Closed,3,-1,1591321406.725115,2

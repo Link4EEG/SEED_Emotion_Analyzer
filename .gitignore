@@ -1,0 +1,29 @@
+# Virtual environment (created at runtime in %LOCALAPPDATA% on Windows)
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Analysis output
+results/
+*.log
+_run.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.specstory/
+.idea/
+.vscode/
+*.swp
+*~
+
+# Distribution archives stay in Releases, not in repo
+*.zip
